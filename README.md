@@ -1,5 +1,3 @@
-ScoutSphere
-
 4-Layer Vacuum-Insulated Fused Silica Probe Architecture for Extreme Radiation, Thermal, and Micrometeoroid Environments
 ScoutSphere is an unpowered, optically transparent protective shell architecture designed for deep-space reconnaissance probes operating in extreme environments such as Jupiter's magnetosphere, upper atmospheric entry interfaces, and dense micrometeoroid belts.
 Instead of relying on opaque multi-layer insulation (MLI) blankets and fragile mechanical camera shutters, ScoutSphere encloses a central sensor core inside four concentric, seamless shells of high-purity fused silica (SiO₂). This creates a 360-degree optically clear, radiation-hardened, vacuum-insulated thermal buffer that maintains an internal operating temperature near +20 °C without active heating or cooling.
